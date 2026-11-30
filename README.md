@@ -1,6 +1,6 @@
 # hii i'm dimos 👋
 
-CS Student | Building AI and Full-Stack systems
+CS | Building AI and Full-Stack systems
 
 ## what i'm up to
 
