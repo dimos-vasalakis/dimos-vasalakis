@@ -7,7 +7,7 @@ CS | Building AI and Full-Stack systems
 * 🎓 **Studying CS** 
 * 🤖 **Building** AI applications & tech projects
 * 🌐 **Networking** for Erasmus, traineeships & international opportunities
-* 🚀 **Focused on** building scalable systems , leveraging cutting-edge technologies to build and ship with high velocity , AI entrepreneurship
+* 🚀 **Focused on** building scalable systems, shipping with high velocity and designing software architecture and distributed systems
 
 ## stack i actually reach for
 
